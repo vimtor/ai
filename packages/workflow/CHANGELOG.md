@@ -1,5 +1,14 @@
 # @ai-sdk/workflow
 
+## 2.0.126
+
+### Patch Changes
+
+- 93b8ff6: chore: remove unnecessary type arguments
+- Updated dependencies [93b8ff6]
+  - ai@7.1.4
+  - @ai-sdk/provider-utils@5.0.91
+
 ## 2.0.125
 
 ### Patch Changes

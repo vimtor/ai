@@ -1,5 +1,12 @@
 # @ai-sdk/tui
 
+## 1.0.195
+
+### Patch Changes
+
+- Updated dependencies [93b8ff6]
+  - ai@7.1.4
+
 ## 1.0.194
 
 ### Patch Changes

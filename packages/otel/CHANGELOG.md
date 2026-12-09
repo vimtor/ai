@@ -1,5 +1,13 @@
 # @ai-sdk/otel
 
+## 1.0.194
+
+### Patch Changes
+
+- 93b8ff6: chore: remove unnecessary type arguments
+- Updated dependencies [93b8ff6]
+  - ai@7.1.4
+
 ## 1.0.193
 
 ### Patch Changes
